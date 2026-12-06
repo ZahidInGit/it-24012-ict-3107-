@@ -1,4 +1,4 @@
-GitHub Repo: <PASTE YOUR GITHUB REPOSITORY URL HERE>
+GitHub Repo: <https://github.com/ZahidInGit/it-24012-ict-3107-/tree/main/Assignment-6-turnitinopenbookct>
 
 # Spring Boot Cognitive Skills Assessment
 
